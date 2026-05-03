@@ -1,0 +1,11 @@
+.DS_Store
+*.d.ts
+**/node_modules
+**/build
+main
+*.txt
+.vscode
+!requirements.txt
+*.pkl
+__pycache__
+*.csv
